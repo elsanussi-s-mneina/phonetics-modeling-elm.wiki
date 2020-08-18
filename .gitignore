@@ -1,0 +1,2 @@
+# Ignore apple desktop services store files:
+.DS_Store
